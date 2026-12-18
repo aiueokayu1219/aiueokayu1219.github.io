@@ -1,0 +1,11 @@
+/* コードブロックは枠の中だけで横スクロールさせる */
+pre { max-width: 100%; overflow-x: auto; }
+
+/* flex/gridの子要素が中身に押し広げられないようにする */
+main, article, .content { min-width: 0; }
+
+/* 表も枠の中で横スクロール */
+table { display: block; max-width: 100%; overflow-x: auto; }
+
+/* 長いインラインコードを途中で折り返せるようにする */
+:not(pre) > code { overflow-wrap: anywhere; }

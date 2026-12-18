@@ -15,6 +15,7 @@ enableRobotsTXT = true
   author = "aiueokayu"
   favicon = "favicon.svg"
   wideLayout = true
+  customCSS = ["/css/custom.css"]
 
   [params.prompt]
     user = "aiueokayu"
